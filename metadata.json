@@ -1,0 +1,6 @@
+{
+  "name": "SubShelf",
+  "description": "High-contrast dark command center for managing 1,000+ Reddit subreddits with OneTab-style collapsible feeds, AI + keyword categorization, inactive cleanup, engagement metrics, and exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
